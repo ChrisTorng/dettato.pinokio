@@ -1,5 +1,9 @@
 # Dettato — unofficial Pinokio launcher
 
+![Project preview](docs/project-preview.webp)
+
+Actual local form with a synthetic example tone selected; inference not run.
+
 Local audio-to-MIDI web UI for [KobiMusic Dettato](https://github.com/kobimusic/dettato).
 
 1. In Pinokio, **Download from URL**: https://github.com/ChrisTorng/dettato.pinokio
